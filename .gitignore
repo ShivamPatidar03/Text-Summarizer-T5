@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Training runs / checkpoints
+runs/
+checkpoints/
+
+# Results and trained model
+results/
+saved_summary_model/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.pb
